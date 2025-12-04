@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_add"
+        android:title="@string/menu_add_note"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_delete"
+        android:title="@string/menu_delete_note"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_use_shared_prefs"
+        android:title="@string/menu_use_shared_prefs"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_use_file"
+        android:title="@string/menu_use_file"
+        app:showAsAction="never" />
+
+</menu>

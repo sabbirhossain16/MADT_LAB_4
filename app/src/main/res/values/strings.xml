@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">NotesApp</string>
+
+    <string name="main_title">My Notes</string>
+    <string name="menu_add_note">Add Note</string>
+    <string name="menu_delete_note">Delete Note</string>
+    <string name="menu_use_shared_prefs">Use SharedPreferences</string>
+    <string name="menu_use_file">Use File Storage</string>
+
+    <string name="add_note_title">Add Note</string>
+    <string name="label_note_name">Note name</string>
+    <string name="label_note_content">Note content</string>
+    <string name="button_save">Save</string>
+
+    <string name="delete_note_title">Delete Note</string>
+    <string name="button_delete">Delete</string>
+
+    <string name="toast_empty_name">Note name cannot be empty</string>
+    <string name="toast_empty_content">Note content cannot be empty</string>
+    <string name="toast_select_note">Please select a note</string>
+</resources>
